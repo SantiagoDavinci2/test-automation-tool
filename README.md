@@ -122,7 +122,7 @@ cd playwright-tests && npx playwright test --ui
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
 | Backend | Java 17, Spring Boot 3 | REST API |
-| Database | PostgreSQL + JPA/Hibernate | Persistence |
+| Database | MySQL + JPA/Hibernate | Persistence |
 | Frontend | TypeScript, React 18, Vite | SPA |
 | Styling | Tailwind CSS | UI |
 | E2E Testing | Playwright | Browser automation |
